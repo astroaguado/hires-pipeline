@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.fits
+*.fits.gz
+*.log
+*.lock
+*.tar*
+*.pdf
+*.png
+.env
