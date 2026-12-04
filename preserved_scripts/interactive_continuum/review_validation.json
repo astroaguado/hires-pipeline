@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-10-16T23:18:57",
+  "results": [
+    {
+      "object": "83069",
+      "ccd": 1,
+      "exposures": 4,
+      "overlaps": 2,
+      "fit_failures": [
+        {
+          "order": 2,
+          "error": "Non-positive continuum"
+        }
+      ]
+    },
+    {
+      "object": "83069",
+      "ccd": 2,
+      "exposures": 4,
+      "overlaps": 0,
+      "fit_failures": [],
+      "export_checksums": true,
+      "max_line_area_bias": 0.00450659421988342
+    },
+    {
+      "object": "83069",
+      "ccd": 3,
+      "exposures": 4,
+      "overlaps": 0,
+      "fit_failures": []
+    },
+    {
+      "object": "9103",
+      "ccd": 1,
+      "exposures": 18,
+      "overlaps": 2,
+      "fit_failures": [
+        {
+          "order": 4,
+          "error": "Non-positive continuum"
+        }
+      ]
+    },
+    {
+      "object": "9103",
+      "ccd": 2,
+      "exposures": 18,
+      "overlaps": 0,
+      "fit_failures": [],
+      "export_checksums": true,
+      "max_line_area_bias": 0.003856753510543154
+    },
+    {
+      "object": "9103",
+      "ccd": 3,
+      "exposures": 18,
+      "overlaps": 0,
+      "fit_failures": []
+    }
+  ],
+  "note": "Numerical smoke checks only; no scientific approval or production writes. Temporary exports were removed."
+}
