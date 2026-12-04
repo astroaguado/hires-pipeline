@@ -1,0 +1,546 @@
+[
+  {
+    "object": "ye_1455703715289781632",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1455703715289781632/setup01_b2x2_C5_e0.073_x0.014/processed/analysis",
+    "status": "preserve_existing",
+    "files_sha256": {
+      "ye_1455703715289781632_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits": "64fa78e7ced4033d90c54345d3f4df39a0ae48469beb9ff63c58747af564d70e",
+      "ye_1455703715289781632_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits": "57558468051701ce3fd8cd059bb2eb36d0755b11b2cef4f7d9912bd5a6b8cf13",
+      "ye_1455703715289781632_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits": "42331f0dc00e7d247881e74764124bdfae73f8ba6e6aea7571357cf749f2688c"
+    },
+    "formal_snr": {
+      "ccd2": 531.8484072527004,
+      "ccd1": 300.1814739380119,
+      "ccd3": null
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_1077710515516587264",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1077710515516587264/setup01_b2x2_C5_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_1077710515516587264_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits": "6bec0cdfa6bd9acaac717f7a1489014d481eb05afef856309cf5a73671543fa4",
+      "ye_1077710515516587264_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits": "09f9902cc677015ea9c2b5e86553c8c6b8fdc6b4d6bf48adf6d676266fb4261b",
+      "ye_1077710515516587264_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits": "fe46948d1a05b63dab22eb2483fd1bdd616844931a20d8538838eb606fbd7c64"
+    },
+    "formal_snr": {
+      "ccd1": 123.31512190702094,
+      "ccd3": null,
+      "ccd2": 230.56148641919455
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_860670699764795008",
+    "setup": "setup03_b2x1_B2_e0.083_x1.058",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_860670699764795008/setup03_b2x1_B2_e0.083_x1.058/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_860670699764795008_setup03_b2x1_B2_e0.083_x1.058final_ccd1.fits": "05a4013197f918744f1f0425653a516a70ada459df77c8e2c261c0640cb655fc",
+      "ye_860670699764795008_setup03_b2x1_B2_e0.083_x1.058final_ccd2.fits": "265277a9d684e17a59d9650d4a540064356050ed4dba0dcdad69a3ed10a1ed5c",
+      "ye_860670699764795008_setup03_b2x1_B2_e0.083_x1.058final_ccd3.fits": "b1a8bdd5a1d9aa63dadfad8601d5418fdf8dfe2d83acc5fa65025246a14516ce"
+    },
+    "formal_snr": {
+      "ccd1": null,
+      "ccd3": 218.33264047017107,
+      "ccd2": 191.54862446523396
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_5735381717990313216",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_5735381717990313216/setup01_b2x2_C5_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_5735381717990313216_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits": "4236696bc1122db926132e4e67274a2bba5dfb0a30283818de38826e3342d5d2",
+      "ye_5735381717990313216_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits": "5dda3487b5424d34cca4efafee59e01ce3054657d24288b0fc5d75b2005e584d",
+      "ye_5735381717990313216_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits": "b9c1eac02b5230b6c7346962747ccd2faaa642f4868bbb18ff683cf4a94b05df"
+    },
+    "formal_snr": {
+      "ccd1": 84.28814921070472,
+      "ccd2": 158.19842061893132,
+      "ccd3": null
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_4387177087049104768",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4387177087049104768/setup01_b2x2_C5_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_4387177087049104768_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits": "0c975713638a4bf7574d41887843bd0751f3b1686e146c1006b269d26f16837d",
+      "ye_4387177087049104768_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits": "7cfe7ef225081a38cfd2b554bafc1a39cdfea9d06a930c5781b2816ef0db1456",
+      "ye_4387177087049104768_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits": "ffefb4c51503ca07c1116cf72b553b79dca20ee7ff319509928f96c0e43caaa9"
+    },
+    "formal_snr": {
+      "ccd3": null,
+      "ccd1": 104.81021710782544,
+      "ccd2": 152.54058280523844
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_4407432840009656704",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4407432840009656704/setup01_b2x2_C5_e0.073_x0.015/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_4407432840009656704_setup01_b2x2_C5_e0.073_x0.015final_ccd1.fits": "4fe79646b85801ae40d690f320973007ef1784f99334441e93969676494f9881",
+      "ye_4407432840009656704_setup01_b2x2_C5_e0.073_x0.015final_ccd2.fits": "965688d5a761fe059362dee42dd44e4faa4f0925d90834f338a19f2fec52994d",
+      "ye_4407432840009656704_setup01_b2x2_C5_e0.073_x0.015final_ccd3.fits": "e59dcfb7352097fb26ee12db967a3d394cc279a8e235d710ac87ffae39849ba0"
+    },
+    "formal_snr": {
+      "ccd1": 93.3297104341567,
+      "ccd2": 126.1849058370883,
+      "ccd3": null
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_860670699764795008",
+    "setup": "setup02_b2x1_B2_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_860670699764795008/setup02_b2x1_B2_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_860670699764795008_setup02_b2x1_B2_e0.073_x0.014final_ccd1.fits": "fc640c827160302e11f3d6765df5d54bad955cfe6fb896646e8607b6aa00c284",
+      "ye_860670699764795008_setup02_b2x1_B2_e0.073_x0.014final_ccd2.fits": "502c4266ed8ec76efbe2b1879701e5756404d225f5e5af4370188bccd85f62e9",
+      "ye_860670699764795008_setup02_b2x1_B2_e0.073_x0.014final_ccd3.fits": "38daee642758744fe5475a784a9a1b83bc0d42206869314534ed4b6defb0afac"
+    },
+    "formal_snr": {
+      "ccd1": 90.6881093708286,
+      "ccd3": null,
+      "ccd2": 117.65212931604721
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_4385081383526153344",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4385081383526153344/setup01_b2x2_C5_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_4385081383526153344_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits": "427f4fd935933b944c071671796bcc87b5a35e1bea48c441a721ff1ebe13874c",
+      "ye_4385081383526153344_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits": "a8378871a29ec1fe029dc9244c0a693b0ce81c9d1964813c0da7d0cfd3cb15a2",
+      "ye_4385081383526153344_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits": "7f91f1c533557661e1e67670a7d6ec64e6e5672ea1cbd5326301f16e08bf60e8"
+    },
+    "formal_snr": {
+      "ccd2": 112.84780935583395,
+      "ccd3": null,
+      "ccd1": 82.56745101235381
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_1370262934438679424",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1370262934438679424/setup01_b2x2_C5_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_1370262934438679424_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits": "0c5e94e6f4f0e30021e7d8e7d8b192af5d88f73b60f442ef4f5dfa3644a2281b",
+      "ye_1370262934438679424_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits": "4802b359489d93394144d6f2bddc25041d320657f689abbf82923d3c8e6d8747",
+      "ye_1370262934438679424_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits": "f5b4f13446dd20b87b691f10a3ec3d6334e951702408fe3a0449e97230195cfc"
+    },
+    "formal_snr": {
+      "ccd1": 62.69025428367557,
+      "ccd2": 112.14558641234628,
+      "ccd3": null
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_4395065979897742976",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4395065979897742976/setup01_b2x2_C5_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_4395065979897742976_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits": "94128bd9f2be95044ac1a42175b31fc570b27fd8ac649ae6b062f8fefad11dd6",
+      "ye_4395065979897742976_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits": "5f0221df165371e5a194ee9cb220b1c4bddee1bd167fdbebe0a0cd67fc5e26e9",
+      "ye_4395065979897742976_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits": "c33d869bfe09c9db99b2e4a72297f64a6d26f0d8d6ee454879fbed787b0d91f5"
+    },
+    "formal_snr": {
+      "ccd1": 73.61696993223033,
+      "ccd2": 102.88225343788955,
+      "ccd3": null
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_3744327410339829376",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_3744327410339829376/setup01_b2x2_C5_e0.073_x0.015/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_3744327410339829376_setup01_b2x2_C5_e0.073_x0.015final_ccd1.fits": "bdb25652a8190598ec623236af246a762fb436a97a0ac1f2329f6bbe1dae0e29",
+      "ye_3744327410339829376_setup01_b2x2_C5_e0.073_x0.015final_ccd2.fits": "2251bd9d6621717cbc3ed19714b8e2e2c5046d99087e87e76eb4c6a7854e3b2c",
+      "ye_3744327410339829376_setup01_b2x2_C5_e0.073_x0.015final_ccd3.fits": "1cbe078a8a4d1b3e98a20e26365bbcef5e9ea28e9412038c449ad47efb33c8b0"
+    },
+    "formal_snr": {
+      "ccd1": 59.28254492468018,
+      "ccd3": null,
+      "ccd2": 79.8962208958098
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_860670699764795008",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_860670699764795008/setup01_b2x2_C5_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_860670699764795008_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits": "3e8f36b8fa3a505c8f379b3213425f96c009a49926489c7e260f7ef1af8512ad",
+      "ye_860670699764795008_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits": "900b3714296d3923687d247391d24f9c9e30be106e51f275995b2734723492df",
+      "ye_860670699764795008_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits": "212b34305906ada1e71cb7a30708c900b9d6ae0c2dd41e1d2eaf30719cb3093d"
+    },
+    "formal_snr": {
+      "ccd3": null,
+      "ccd1": 37.88041210704924,
+      "ccd2": 69.9607595311343
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_5439170674129466368",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_5439170674129466368/setup01_b2x2_C5_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_5439170674129466368_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits": "9f5404275402c9c2549a2c9d18e776b4933268ab4a1fd221bea779a607f67974",
+      "ye_5439170674129466368_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits": "ce246ac8bf298b263dbbe8649f66db9579ff51b56763ccee08f2aa5db3b62736",
+      "ye_5439170674129466368_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits": "3788c2a55fe4474e5169bbc65f082241e22347459dfc8e1e7d437d205a4548b7"
+    },
+    "formal_snr": {
+      "ccd3": null,
+      "ccd1": 45.74709521831606,
+      "ccd2": 69.23842802434768
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_1424168141257637760",
+    "setup": "setup01_b2x1_B2_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1424168141257637760/setup01_b2x1_B2_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_1424168141257637760_setup01_b2x1_B2_e0.073_x0.014final_ccd1.fits": "bfb5cb28d7daf1c44590bd42ef9ed0ef1f89eecbd3533beda8f3fa85e37f3c7e",
+      "ye_1424168141257637760_setup01_b2x1_B2_e0.073_x0.014final_ccd2.fits": "b7364f3e162270915a528e75462d72ab8b6ef5e492e00c84a9376591c6734e90",
+      "ye_1424168141257637760_setup01_b2x1_B2_e0.073_x0.014final_ccd3.fits": "667b109b6b8658b9037fedb061127d5013665e6b18807892ab382076bfdea421"
+    },
+    "formal_snr": {
+      "ccd1": 33.1197481479561,
+      "ccd3": null,
+      "ccd2": 46.811537546051895
+    },
+    "screening_FeII": 5,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_1058762215022882816",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1058762215022882816/setup01_b2x2_C5_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_1058762215022882816_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits": "582b834a35afd90df440ef0e292ee03bd4dbffcf4f13693bbb1178b0761e9902",
+      "ye_1058762215022882816_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits": "873540e425d60fbd70422af7e611ca6b2304afe8db0948ea630f9500dcc64aa2",
+      "ye_1058762215022882816_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits": "f3467d984cfb0d0598fa1a21730a9b19a08eeb56ce31eb8c33c61d7d0cf1e26d"
+    },
+    "formal_snr": {
+      "ccd1": 94.06005045082327,
+      "ccd3": null,
+      "ccd2": 155.3881687597032
+    },
+    "screening_FeII": 4,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_661469566820910464",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_661469566820910464/setup01_b2x2_C5_e0.073_x0.015/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_661469566820910464_setup01_b2x2_C5_e0.073_x0.015final_ccd1.fits": "4f8047955237a77a603f96df132f63a2b360e94081d79f53eee2fc6df87a545e",
+      "ye_661469566820910464_setup01_b2x2_C5_e0.073_x0.015final_ccd2.fits": "6aba0ac30891aa067a3e45175e91ede57538726e00ce5abd0979d08e693d0678",
+      "ye_661469566820910464_setup01_b2x2_C5_e0.073_x0.015final_ccd3.fits": "f66afe1ee55af483ceffd2bd5f40a3ce9adf7852bad4f63a2391b042eeaf44a7"
+    },
+    "formal_snr": {
+      "ccd1": 50.741173991255906,
+      "ccd3": null,
+      "ccd2": 66.41102218033983
+    },
+    "screening_FeII": 4,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_694810504586905600",
+    "setup": "setup01_b2x1_C5_e0.073_x0.015",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_694810504586905600/setup01_b2x1_C5_e0.073_x0.015/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_694810504586905600_setup01_b2x1_C5_e0.073_x0.015final_ccd1.fits": "87b4433995b9127551ff2596806e4b599f63c798a0c182758bf0676785bb7afe",
+      "ye_694810504586905600_setup01_b2x1_C5_e0.073_x0.015final_ccd2.fits": "39ce10aabe2d87695bdce57a77c05ac76cb1d407c3faa5b702dd7530665abdba",
+      "ye_694810504586905600_setup01_b2x1_C5_e0.073_x0.015final_ccd3.fits": "301086d5e041cafceef3694eff0357845bafc35bb096116b0e8a176d327293de"
+    },
+    "formal_snr": {
+      "ccd3": null,
+      "ccd1": 43.628287294541785,
+      "ccd2": 65.03581541912752
+    },
+    "screening_FeII": 4,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_4441490624997206400",
+    "setup": "setup01_b2x1_B2_e0.073_x0.014",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4441490624997206400/setup01_b2x1_B2_e0.073_x0.014/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_4441490624997206400_setup01_b2x1_B2_e0.073_x0.014final_ccd1.fits": "2b827b13e5fc0093fd0753acd429adf9503a2c9af135c1ec086ce23deff2ec91",
+      "ye_4441490624997206400_setup01_b2x1_B2_e0.073_x0.014final_ccd2.fits": "864aac1b93cc71c5c9908011a070ecd08077dcc8c2f5d9638ec9e006b7036b97",
+      "ye_4441490624997206400_setup01_b2x1_B2_e0.073_x0.014final_ccd3.fits": "9fea09103649998bfcbdd193d8fc85d3575a209ad4b72bedee394529d7bff7e1"
+    },
+    "formal_snr": {
+      "ccd3": null,
+      "ccd1": 32.03623264193348,
+      "ccd2": 50.8855426421511
+    },
+    "screening_FeII": 4,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_1388753524561982080",
+    "setup": "setup01_b2x2_C5_e0.073_x0.017",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1388753524561982080/setup01_b2x2_C5_e0.073_x0.017/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_1388753524561982080_setup01_b2x2_C5_e0.073_x0.017final_ccd1.fits": "bee41cc3ae026d4041f6707825a12f92ad20ffe6ab5a4be0f1d4613a21f17ee6",
+      "ye_1388753524561982080_setup01_b2x2_C5_e0.073_x0.017final_ccd2.fits": "eac93323451cff20aeecf4e20e70073038d5a45a8de889a67079d45829c26d6a",
+      "ye_1388753524561982080_setup01_b2x2_C5_e0.073_x0.017final_ccd3.fits": "4eeef54c0aed46e17164d1c92ad36378d0fee9b0551d532a3ca708ef59960434"
+    },
+    "formal_snr": {
+      "ccd2": 49.365268914554214,
+      "ccd3": null,
+      "ccd1": 32.554603746082684
+    },
+    "screening_FeII": 4,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_4454087076881836672",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4454087076881836672/setup01_b2x2_C5_e0.073_x0.015/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_4454087076881836672_setup01_b2x2_C5_e0.073_x0.015final_ccd1.fits": "2f3e88b0b20e3d7ee4d8bd1f0a3bb9981e16604c91ad122bb2a041cf1c3aabb0",
+      "ye_4454087076881836672_setup01_b2x2_C5_e0.073_x0.015final_ccd2.fits": "0f55846b13d207c4c0ced5b454f73eded0ea4b66fb04236f561f2a878884c99c",
+      "ye_4454087076881836672_setup01_b2x2_C5_e0.073_x0.015final_ccd3.fits": "dbf5b8bf2f6390046dc71fba0d999375965bd3d1b0f51b459744e761f326193e"
+    },
+    "formal_snr": {
+      "ccd3": null,
+      "ccd2": 46.32956134733201,
+      "ccd1": 34.2674674536485
+    },
+    "screening_FeII": 4,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_4441490624997206400",
+    "setup": "setup02_b2x1_B2_e0.083_x1.058",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4441490624997206400/setup02_b2x1_B2_e0.083_x1.058/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_4441490624997206400_setup02_b2x1_B2_e0.083_x1.058final_ccd1.fits": "389040285230a7f167cf59f49197be15853fabfa956af8327025863c051b6f19",
+      "ye_4441490624997206400_setup02_b2x1_B2_e0.083_x1.058final_ccd2.fits": "ad85e614d02a54541e16fc4946827738dad8342d6d2f50d980761e6d5931b7a3",
+      "ye_4441490624997206400_setup02_b2x1_B2_e0.083_x1.058final_ccd3.fits": "23e60f0c07bea2d1eb0e288ce1627c8466b13089830706f196b8fd4d12d02e20"
+    },
+    "formal_snr": {
+      "ccd2": 32.96567897381883,
+      "ccd3": 47.21168054045869,
+      "ccd1": null
+    },
+    "screening_FeII": 3,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_1058762215022882816",
+    "setup": "setup02_b2x1_B2_e0.083_x1.058",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1058762215022882816/setup02_b2x1_B2_e0.083_x1.058/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_1058762215022882816_setup02_b2x1_B2_e0.083_x1.058final_ccd1.fits": "ce5eba0a9ac839eca1f34971cd495793024df0bcb9346f390b7df5f07bb1114d",
+      "ye_1058762215022882816_setup02_b2x1_B2_e0.083_x1.058final_ccd2.fits": "5d9fe3c7f48a0dd0fa89e66639b65a57c860ed6199dccdc7046c050b43f71bdd",
+      "ye_1058762215022882816_setup02_b2x1_B2_e0.083_x1.058final_ccd3.fits": "49ac24801be482c950cd99c72d86d1d56c55ece5f0ddbc3d8ffaff117fb58670"
+    },
+    "formal_snr": {
+      "ccd1": null,
+      "ccd3": 74.44024701060012,
+      "ccd2": 70.33366592248944
+    },
+    "screening_FeII": 2,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_1906988676548727296",
+    "setup": "setup01_b2x2_C5_e0.073_x0.013",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1906988676548727296/setup01_b2x2_C5_e0.073_x0.013/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_1906988676548727296_setup01_b2x2_C5_e0.073_x0.013final_ccd2.fits": "13ee9935cc3aebd2005a076468576841c191b686f864547194f31e50ac6210a5"
+    },
+    "formal_snr": {
+      "ccd2": 151.06549855862843
+    },
+    "screening_FeII": 1,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_1262401668386861952",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1262401668386861952/setup01_b2x2_C5_e0.073_x0.015/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_1262401668386861952_setup01_b2x2_C5_e0.073_x0.015final_ccd1.fits": "ccebbce49ce436f5480864d3643165940a43c6e2b4f69e2fa77d96f3a491478b",
+      "ye_1262401668386861952_setup01_b2x2_C5_e0.073_x0.015final_ccd2.fits": "2c25eb8d84ef09cf3523f1bbbaa19ffb4b68f25fc66ffe8d3d17be2db493a3a3",
+      "ye_1262401668386861952_setup01_b2x2_C5_e0.073_x0.015final_ccd3.fits": "5c7277dd535c56d324a47fbc8b75641c400296a438a603f3ebe12b1920bf1190"
+    },
+    "formal_snr": {
+      "ccd2": 137.17761901280682,
+      "ccd1": 13.639877151919704,
+      "ccd3": null
+    },
+    "screening_FeII": 1,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_6878939403622862720",
+    "setup": "setup01_b2x2_C5_e0.073_x0.013",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_6878939403622862720/setup01_b2x2_C5_e0.073_x0.013/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_6878939403622862720_setup01_b2x2_C5_e0.073_x0.013final_ccd2.fits": "ac03f6d80591115b0f1ae7b1a03d013a764e50e1cdc85923e19ff17ee207978a"
+    },
+    "formal_snr": {
+      "ccd2": 116.95165376924203
+    },
+    "screening_FeII": 1,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "169389498",
+    "setup": "setup01_b2x2_C5_e0.073_x0.013",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/169389498/setup01_b2x2_C5_e0.073_x0.013/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "169389498_setup01_b2x2_C5_e0.073_x0.013final_ccd2.fits": "4fe1ead5398aea0c78ef17d08d3c8cc95bf11a52c2d1b128cfd4c8ce8abb1e15"
+    },
+    "formal_snr": {
+      "ccd2": 107.5346698489247
+    },
+    "screening_FeII": 1,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_3879069845904157568",
+    "setup": "setup01_b2x1_C5_e0.073_x0.017",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_3879069845904157568/setup01_b2x1_C5_e0.073_x0.017/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_3879069845904157568_setup01_b2x1_C5_e0.073_x0.017final_ccd1.fits": "a29d02715c3b06e37fa9ad4746edf266da1e0bd689a24fafb150ee13dbeafc58",
+      "ye_3879069845904157568_setup01_b2x1_C5_e0.073_x0.017final_ccd2.fits": "8dfaf2f58716c877aadcaf58c0f6bee57f6b2ce03a16298e368aa0a2b995555c",
+      "ye_3879069845904157568_setup01_b2x1_C5_e0.073_x0.017final_ccd3.fits": "86a18f22edd83278c1783523636f4bbbd4e9efa0b21438a69e17cf3d4686095f"
+    },
+    "formal_snr": {
+      "ccd3": null,
+      "ccd1": 15.342142035651683,
+      "ccd2": 22.30706428461953
+    },
+    "screening_FeII": 1,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_6876732649422636160",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_6876732649422636160/setup01_b2x2_C5_e0.073_x0.015/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_6876732649422636160_setup01_b2x2_C5_e0.073_x0.015final_ccd1.fits": "0ab09f8c82317f53cceb5870a88b1932408aa4f10c1b9ec951298154278805dc",
+      "ye_6876732649422636160_setup01_b2x2_C5_e0.073_x0.015final_ccd2.fits": "bc8159b16c3a452f11630a12a7dd25999cac01bb2dc3d00b0e768fe4592b35eb",
+      "ye_6876732649422636160_setup01_b2x2_C5_e0.073_x0.015final_ccd3.fits": "46805d28afb2927c087387b35de230fbea2077deb608e4ec8a04a8273955d432"
+    },
+    "formal_snr": {
+      "ccd3": null,
+      "ccd2": 144.77538281940963,
+      "ccd1": 109.64864423888233
+    },
+    "screening_FeII": 0,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_396335108052767",
+    "setup": "setup01_b2x2_C5_e0.073_x0.013",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_396335108052767/setup01_b2x2_C5_e0.073_x0.013/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_396335108052767_setup01_b2x2_C5_e0.073_x0.013final_ccd1.fits": "81d492973bdb0ac8668ce6f5b09ea020afc72f3b64116c79d8a8f04b0624bfc8",
+      "ye_396335108052767_setup01_b2x2_C5_e0.073_x0.013final_ccd2.fits": "4607ec83c567af0b04ea65c6c67fe2863fcd1b911c3a605d00cbab141946eac9",
+      "ye_396335108052767_setup01_b2x2_C5_e0.073_x0.013final_ccd3.fits": "5e36d55945a0bf72aaff4294f8347f1b0b4c421ad283328321e7f50ef6e25e7e"
+    },
+    "formal_snr": {
+      "ccd1": 48.30169973733418,
+      "ccd3": null,
+      "ccd2": 83.04645344271931
+    },
+    "screening_FeII": 0,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_396334850941933",
+    "setup": "setup01_b2x2_C5_e0.073_x0.013",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_396334850941933/setup01_b2x2_C5_e0.073_x0.013/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_396334850941933_setup01_b2x2_C5_e0.073_x0.013final_ccd1.fits": "472548efa7267bbf7afa5361ba585c579c4d059aeeb75f034b294018c8471bd9",
+      "ye_396334850941933_setup01_b2x2_C5_e0.073_x0.013final_ccd2.fits": "b65135f357d06a103aaf34539e865e1c7107a75518b05c30b93832728b403186",
+      "ye_396334850941933_setup01_b2x2_C5_e0.073_x0.013final_ccd3.fits": "8020463a31cfafddcee6580c75ac052c5de2c70d4b85ae7e6019f0e7dc1bbbef"
+    },
+    "formal_snr": {
+      "ccd1": 37.57211897980106,
+      "ccd3": null,
+      "ccd2": 63.328857208398254
+    },
+    "screening_FeII": 0,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  },
+  {
+    "object": "ye_6876732649422636160",
+    "setup": "setup02_b2x2_C5_e0.094_x0.244",
+    "analysis": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_6876732649422636160/setup02_b2x2_C5_e0.094_x0.244/processed/analysis",
+    "status": "prepared",
+    "files_sha256": {
+      "ye_6876732649422636160_setup02_b2x2_C5_e0.094_x0.244final_ccd1.fits": "0495bb03fa9ec4de301f4ab2f8b11658221107b7d8e52d14c9c51ca22975ac58",
+      "ye_6876732649422636160_setup02_b2x2_C5_e0.094_x0.244final_ccd2.fits": "9b585a131a2fc619607cf2762088ca5a6c0309b0e160223117bdc9e3c607cabc"
+    },
+    "formal_snr": {
+      "ccd1": 20.864500287025614,
+      "ccd2": 28.93200372910089
+    },
+    "screening_FeII": 0,
+    "note": "FeII screening is not a detection or equilibrium validation."
+  }
+]

@@ -1,0 +1,32 @@
+object,setup,status,step,reason
+ye_1455703715289781632,setup01_b2x2_C5_e0.073_x0.014,preserve_existing,,
+ye_1077710515516587264,setup01_b2x2_C5_e0.073_x0.014,completed,abundances,
+ye_860670699764795008,setup03_b2x1_B2_e0.083_x1.058,pending_review,equilibrium,RuntimeError: Insufficient lines 10 2
+ye_5735381717990313216,setup01_b2x2_C5_e0.073_x0.014,pending_review,equilibrium,RuntimeError: Insufficient lines 2 1
+ye_4387177087049104768,setup01_b2x2_C5_e0.073_x0.014,completed,abundances,
+ye_4407432840009656704,setup01_b2x2_C5_e0.073_x0.015,completed,abundances,
+ye_860670699764795008,setup02_b2x1_B2_e0.073_x0.014,pending_review,equilibrium,RuntimeError: Insufficient lines 6 3
+ye_4385081383526153344,setup01_b2x2_C5_e0.073_x0.014,pending_review,measure_lines.py,ValueError: `x0` is infeasible.
+ye_1370262934438679424,setup01_b2x2_C5_e0.073_x0.014,pending_review,equilibrium,RuntimeError: Insufficient lines 7 2
+ye_4395065979897742976,setup01_b2x2_C5_e0.073_x0.014,pending_review,measure_lines.py,ValueError: `x0` is infeasible.
+ye_3744327410339829376,setup01_b2x2_C5_e0.073_x0.015,pending_review,equilibrium,No converged LTE equilibrium
+ye_860670699764795008,setup01_b2x2_C5_e0.073_x0.014,pending_review,equilibrium,RuntimeError: Insufficient lines 10 0
+ye_5439170674129466368,setup01_b2x2_C5_e0.073_x0.014,pending_review,measure_lines.py,ValueError: zero-size array to reduction operation minimum which has no identity
+ye_1424168141257637760,setup01_b2x1_B2_e0.073_x0.014,pending_review,equilibrium,RuntimeError: Insufficient lines 4 6
+ye_1058762215022882816,setup01_b2x2_C5_e0.073_x0.014,pending_review,equilibrium,RuntimeError: Insufficient lines 0 0
+ye_661469566820910464,setup01_b2x2_C5_e0.073_x0.015,pending_review,equilibrium,RuntimeError: Insufficient lines 4 0
+ye_694810504586905600,setup01_b2x1_C5_e0.073_x0.015,pending_review,equilibrium,RuntimeError: Insufficient lines 9 0
+ye_4441490624997206400,setup01_b2x1_B2_e0.073_x0.014,pending_review,equilibrium,RuntimeError: Insufficient lines 6 0
+ye_1388753524561982080,setup01_b2x2_C5_e0.073_x0.017,pending_insufficient_Fe,measure_lines.py,
+ye_4454087076881836672,setup01_b2x2_C5_e0.073_x0.015,pending_review,equilibrium,No converged LTE equilibrium
+ye_4441490624997206400,setup02_b2x1_B2_e0.083_x1.058,pending_review,equilibrium,RuntimeError: Insufficient lines 6 0
+ye_1058762215022882816,setup02_b2x1_B2_e0.083_x1.058,pending_review,equilibrium,RuntimeError: Insufficient lines 0 0
+ye_1906988676548727296,setup01_b2x2_C5_e0.073_x0.013,pending_review,equilibrium,No converged LTE equilibrium
+ye_1262401668386861952,setup01_b2x2_C5_e0.073_x0.015,pending_review,equilibrium,RuntimeError: Insufficient lines 0 2
+ye_6878939403622862720,setup01_b2x2_C5_e0.073_x0.013,pending_review,equilibrium,RuntimeError: Insufficient lines 13 3
+169389498,setup01_b2x2_C5_e0.073_x0.013,pending_review,equilibrium,RuntimeError: Insufficient lines 0 3
+ye_3879069845904157568,setup01_b2x1_C5_e0.073_x0.017,pending_insufficient_Fe,measure_lines.py,
+ye_6876732649422636160,setup01_b2x2_C5_e0.073_x0.015,pending_insufficient_Fe,measure_lines.py,
+ye_396335108052767,setup01_b2x2_C5_e0.073_x0.013,pending_insufficient_Fe,measure_lines.py,
+ye_396334850941933,setup01_b2x2_C5_e0.073_x0.013,pending_insufficient_Fe,measure_lines.py,
+ye_6876732649422636160,setup02_b2x2_C5_e0.094_x0.244,pending_review,measure_lines.py,ValueError: `x0` is infeasible.

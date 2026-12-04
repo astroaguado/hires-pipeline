@@ -1,0 +1,13 @@
+{
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:12:24) [GCC 11.2.0]",
+  "executable": "/home/aguado/miniconda3/bin/python",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.14.0",
+    "astropy": "6.1.0",
+    "matplotlib": "3.11.1",
+    "pandas": "2.2.2",
+    "numba": null,
+    "flask": null
+  }
+}

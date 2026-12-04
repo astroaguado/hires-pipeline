@@ -1,0 +1,130 @@
+[
+  {
+    "file": "ye_1455703715289781632_setup01_b2x2_C5_e0.073_x0.014final_ccd2.fits",
+    "retained_legacy_ccd1": false,
+    "columns": {
+      "WAVE": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "GRID": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "FLUX": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "ERR": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "NORDER": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "MASK": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "EXPERIMENTAL": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "COVERAGE": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "OVERLAP_CHI2": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      }
+    }
+  },
+  {
+    "file": "ye_1455703715289781632_setup01_b2x2_C5_e0.073_x0.014final_ccd1.fits",
+    "retained_legacy_ccd1": true,
+    "columns": {
+      "WAVE": {
+        "same_shape": false,
+        "equal": false,
+        "max_abs_difference": null
+      },
+      "FLUX": {
+        "same_shape": false,
+        "equal": false,
+        "max_abs_difference": null
+      },
+      "ERR": {
+        "same_shape": false,
+        "equal": false,
+        "max_abs_difference": null
+      },
+      "EXPERIMENTAL": {
+        "same_shape": false,
+        "equal": false,
+        "max_abs_difference": null
+      }
+    }
+  },
+  {
+    "file": "ye_1455703715289781632_setup01_b2x2_C5_e0.073_x0.014final_ccd3.fits",
+    "retained_legacy_ccd1": false,
+    "columns": {
+      "WAVE": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "GRID": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "FLUX": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "ERR": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "NORDER": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "MASK": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "EXPERIMENTAL": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "COVERAGE": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": 0.0
+      },
+      "OVERLAP_CHI2": {
+        "same_shape": true,
+        "equal": true,
+        "max_abs_difference": NaN
+      }
+    }
+  }
+]

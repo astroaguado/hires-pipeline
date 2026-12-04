@@ -1,0 +1,212 @@
+{
+  "J0815+4729_setup03_b2x2_C5_e0.073_x0.015final_ccd1.fits": {
+    "1:WAVE": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:GRID": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:FLUX": {
+      "equal": false,
+      "max_diff": 0.0009297546441757731
+    },
+    "1:ERR": {
+      "equal": false,
+      "max_diff": 0.005987389010897459
+    },
+    "1:NORDER": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:MASK": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:EXPERIMENTAL": {
+      "equal": true,
+      "max_diff": null
+    },
+    "1:COVERAGE": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:OVERLAP_CHI2": {
+      "equal": false,
+      "max_diff": 6.983525137393976e-05
+    },
+    "2:ROW": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "2:COL": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "2:COV": {
+      "equal": false,
+      "max_diff": 0.6409699513897067
+    },
+    "3:None": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "4:None": {
+      "equal": false,
+      "max_diff": 0.004945764116015994
+    },
+    "5:None": {
+      "equal": false,
+      "max_diff": 0.03652835511536523
+    },
+    "6:None": {
+      "equal": false,
+      "max_diff": 2.2649765014648438e-06
+    },
+    "7:None": {
+      "equal": true,
+      "max_diff": null
+    }
+  },
+  "J0815+4729_setup03_b2x2_C5_e0.073_x0.015final_ccd3.fits": {
+    "1:WAVE": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:GRID": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:FLUX": {
+      "equal": false,
+      "max_diff": 6.754897308169916e-09
+    },
+    "1:ERR": {
+      "equal": false,
+      "max_diff": 1.2366110219153015e-10
+    },
+    "1:NORDER": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:MASK": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:EXPERIMENTAL": {
+      "equal": true,
+      "max_diff": null
+    },
+    "1:COVERAGE": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:OVERLAP_CHI2": {
+      "equal": true,
+      "max_diff": NaN
+    },
+    "2:ROW": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "2:COL": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "2:COV": {
+      "equal": false,
+      "max_diff": 1.6554375600365268e-12
+    },
+    "3:None": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "4:None": {
+      "equal": false,
+      "max_diff": 7.019872683144968e-09
+    },
+    "5:None": {
+      "equal": false,
+      "max_diff": 1.5420391352716223e-10
+    },
+    "6:None": {
+      "equal": false,
+      "max_diff": 2.7418136596679688e-06
+    },
+    "7:None": {
+      "equal": true,
+      "max_diff": null
+    }
+  },
+  "J0815+4729_setup03_b2x2_C5_e0.073_x0.015final_ccd2.fits": {
+    "1:WAVE": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:GRID": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:FLUX": {
+      "equal": false,
+      "max_diff": 7.602714680032818e-09
+    },
+    "1:ERR": {
+      "equal": false,
+      "max_diff": 1.7046691488942223e-10
+    },
+    "1:NORDER": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:MASK": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:EXPERIMENTAL": {
+      "equal": true,
+      "max_diff": null
+    },
+    "1:COVERAGE": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "1:OVERLAP_CHI2": {
+      "equal": false,
+      "max_diff": 2.437610593375439e-07
+    },
+    "2:ROW": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "2:COL": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "2:COV": {
+      "equal": false,
+      "max_diff": 3.713139713236446e-12
+    },
+    "3:None": {
+      "equal": true,
+      "max_diff": 0.0
+    },
+    "4:None": {
+      "equal": false,
+      "max_diff": 7.608344176901483e-09
+    },
+    "5:None": {
+      "equal": false,
+      "max_diff": 2.038425678252409e-10
+    },
+    "6:None": {
+      "equal": false,
+      "max_diff": 4.410743713378906e-06
+    },
+    "7:None": {
+      "equal": true,
+      "max_diff": null
+    }
+  }
+}

@@ -1,0 +1,1123 @@
+[
+  {
+    "object": "ye_1455703715289781632",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1455703715289781632/setup01_b2x2_C5_e0.073_x0.014/processed",
+    "snr": {
+      "ccd2": 531.8484072527004,
+      "ccd1": 300.1814739380119,
+      "ccd3": null
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.43600275868182303,
+        "peak_sigma": 116.78737690311867
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.20006059594277914,
+        "peak_sigma": 65.92776144784276
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.37022891938167635,
+        "peak_sigma": 129.07378427745977
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.45552720236160427,
+        "peak_sigma": 156.9461587411639
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.512797219087795,
+        "peak_sigma": 274.97648791699925
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_1077710515516587264",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1077710515516587264/setup01_b2x2_C5_e0.073_x0.014/processed",
+    "snr": {
+      "ccd1": 123.31512190702094,
+      "ccd3": null,
+      "ccd2": 230.56148641919455
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.4507420157437,
+        "peak_sigma": 36.963522395765686
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.21941460719568218,
+        "peak_sigma": 30.08227300669737
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.37368808859385527,
+        "peak_sigma": 54.65832207652423
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.45347252472399047,
+        "peak_sigma": 66.06995387782773
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.5183467370288977,
+        "peak_sigma": 132.11388604027894
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_860670699764795008",
+    "setup": "setup03_b2x1_B2_e0.083_x1.058",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_860670699764795008/setup03_b2x1_B2_e0.083_x1.058/processed",
+    "snr": {
+      "ccd1": null,
+      "ccd3": 218.33264047017107,
+      "ccd2": 191.54862446523396
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.27499731803293503,
+        "peak_sigma": 50.00075651210727
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.09347983879330446,
+        "peak_sigma": 15.950729168102692
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.21432025930294363,
+        "peak_sigma": 39.36053854899822
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.3211108655297872,
+        "peak_sigma": 80.17915747582948
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.3844429011442546,
+        "peak_sigma": 86.20910966549671
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_5735381717990313216",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_5735381717990313216/setup01_b2x2_C5_e0.073_x0.014/processed",
+    "snr": {
+      "ccd1": 84.28814921070472,
+      "ccd2": 158.19842061893132,
+      "ccd3": null
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.3312936391193223,
+        "peak_sigma": 26.008052722851268
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.13192072289476664,
+        "peak_sigma": 12.46666618544218
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.2606404934546789,
+        "peak_sigma": 24.19313831236567
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.3371355155488427,
+        "peak_sigma": 36.57596383149572
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.4261025823284217,
+        "peak_sigma": 83.8905748307586
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_4387177087049104768",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4387177087049104768/setup01_b2x2_C5_e0.073_x0.014/processed",
+    "snr": {
+      "ccd3": null,
+      "ccd1": 104.81021710782544,
+      "ccd2": 152.54058280523844
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.3881486644303499,
+        "peak_sigma": 35.26955390750605
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.19562392926094974,
+        "peak_sigma": 22.004528262593897
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.3575821500182048,
+        "peak_sigma": 38.7917579959878
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.4146208802648871,
+        "peak_sigma": 67.15208673563178
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.541469095690182,
+        "peak_sigma": 98.20693141944575
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_4407432840009656704",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4407432840009656704/setup01_b2x2_C5_e0.073_x0.015/processed",
+    "snr": {
+      "ccd1": 93.3297104341567,
+      "ccd2": 126.1849058370883,
+      "ccd3": null
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.3522944279628121,
+        "peak_sigma": 28.705082294397098
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.1582762059703835,
+        "peak_sigma": 16.16149259998012
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.30491674182763995,
+        "peak_sigma": 25.808507801032704
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.3771464440383634,
+        "peak_sigma": 49.962136731646375
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.4879848357181744,
+        "peak_sigma": 69.87260943103041
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_860670699764795008",
+    "setup": "setup02_b2x1_B2_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_860670699764795008/setup02_b2x1_B2_e0.073_x0.014/processed",
+    "snr": {
+      "ccd1": 90.6881093708286,
+      "ccd3": null,
+      "ccd2": 117.65212931604721
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.2702821565223996,
+        "peak_sigma": 19.705214769903353
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.08021756230657129,
+        "peak_sigma": 7.6674639479167634
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.22186350567084867,
+        "peak_sigma": 22.489127657453917
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.32216230480031516,
+        "peak_sigma": 41.529285819869834
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.4177813980063041,
+        "peak_sigma": 44.862445519572084
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_4385081383526153344",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4385081383526153344/setup01_b2x2_C5_e0.073_x0.014/processed",
+    "snr": {
+      "ccd2": 112.84780935583395,
+      "ccd3": null,
+      "ccd1": 82.56745101235381
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.3164687099091087,
+        "peak_sigma": 22.077672010036302
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.10879494677708723,
+        "peak_sigma": 8.168041315148
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.23708634132339323,
+        "peak_sigma": 22.295831517551342
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.3419765420721622,
+        "peak_sigma": 39.45768418738818
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.46143855613877616,
+        "peak_sigma": 52.454223792027925
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_1370262934438679424",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1370262934438679424/setup01_b2x2_C5_e0.073_x0.014/processed",
+    "snr": {
+      "ccd1": 62.69025428367557,
+      "ccd2": 112.14558641234628,
+      "ccd3": null
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.2575648952849888,
+        "peak_sigma": 14.529649805303364
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.08024186248140719,
+        "peak_sigma": 5.5584295559419985
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.16344505705332713,
+        "peak_sigma": 11.723126375886517
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.2678127641668333,
+        "peak_sigma": 17.416046912197892
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.33338836502128755,
+        "peak_sigma": 45.18954731988475
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_4395065979897742976",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4395065979897742976/setup01_b2x2_C5_e0.073_x0.014/processed",
+    "snr": {
+      "ccd1": 73.61696993223033,
+      "ccd2": 102.88225343788955,
+      "ccd3": null
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.4433795349138212,
+        "peak_sigma": 28.977122190700292
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.2497147585807209,
+        "peak_sigma": 17.132205640346363
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.3885002716070689,
+        "peak_sigma": 28.781889262472045
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.46083551339790574,
+        "peak_sigma": 53.10577831373202
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.5741121676466521,
+        "peak_sigma": 74.44968775661468
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_3744327410339829376",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_3744327410339829376/setup01_b2x2_C5_e0.073_x0.015/processed",
+    "snr": {
+      "ccd1": 59.28254492468018,
+      "ccd3": null,
+      "ccd2": 79.8962208958098
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.37027801124746873,
+        "peak_sigma": 17.97257252416907
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.19147857993250972,
+        "peak_sigma": 12.083709986775572
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.3297168545170769,
+        "peak_sigma": 20.477940413180526
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.4201115207175167,
+        "peak_sigma": 38.47758359351299
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.5452148615450372,
+        "peak_sigma": 54.124276175531435
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_860670699764795008",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_860670699764795008/setup01_b2x2_C5_e0.073_x0.014/processed",
+    "snr": {
+      "ccd3": null,
+      "ccd1": 37.88041210704924,
+      "ccd2": 69.9607595311343
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.23811877423594763,
+        "peak_sigma": 8.188653574426958
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.1486288826659664,
+        "peak_sigma": 6.109314581315802
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.21942398017118137,
+        "peak_sigma": 9.381968499860584
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.31787463428349017,
+        "peak_sigma": 11.987511456210168
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.3431166911306869,
+        "peak_sigma": 30.488248583249092
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_5439170674129466368",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_5439170674129466368/setup01_b2x2_C5_e0.073_x0.014/processed",
+    "snr": {
+      "ccd3": null,
+      "ccd1": 45.74709521831606,
+      "ccd2": 69.23842802434768
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.428025935733215,
+        "peak_sigma": 18.669991666730137
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.17301235748891808,
+        "peak_sigma": 8.584195656343255
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.3683477225382463,
+        "peak_sigma": 19.0928269035684
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.42223819094713055,
+        "peak_sigma": 26.475829041711172
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.39774904772482333,
+        "peak_sigma": 10.842968038414943
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_1424168141257637760",
+    "setup": "setup01_b2x1_B2_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1424168141257637760/setup01_b2x1_B2_e0.073_x0.014/processed",
+    "snr": {
+      "ccd1": 33.1197481479561,
+      "ccd3": null,
+      "ccd2": 46.811537546051895
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.3634071958156908,
+        "peak_sigma": 9.792183304650019
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.17864774933484573,
+        "peak_sigma": 6.2353445049144645
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.3358941662874695,
+        "peak_sigma": 11.1179165043609
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.4058248305196388,
+        "peak_sigma": 18.638156692692124
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.5126092768551738,
+        "peak_sigma": 32.02499031273319
+      }
+    ],
+    "n_strong_FeII": 5
+  },
+  {
+    "object": "ye_1058762215022882816",
+    "setup": "setup01_b2x2_C5_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1058762215022882816/setup01_b2x2_C5_e0.073_x0.014/processed",
+    "snr": {
+      "ccd1": 94.06005045082327,
+      "ccd3": null,
+      "ccd2": 155.3881687597032
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.09427172363915803,
+        "peak_sigma": 8.334952901198648
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.02938541515072257,
+        "peak_sigma": 3.044244263439398
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.053828028042576914,
+        "peak_sigma": 5.788344932165357
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.12128209543446267,
+        "peak_sigma": 10.615105630668316
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.1614628358015071,
+        "peak_sigma": 26.04611331772041
+      }
+    ],
+    "n_strong_FeII": 4
+  },
+  {
+    "object": "ye_661469566820910464",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_661469566820910464/setup01_b2x2_C5_e0.073_x0.015/processed",
+    "snr": {
+      "ccd1": 50.741173991255906,
+      "ccd3": null,
+      "ccd2": 66.41102218033983
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.19871076060372894,
+        "peak_sigma": 7.634269836229026
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.054023805878208986,
+        "peak_sigma": 2.8839168904476287
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.10685165906670813,
+        "peak_sigma": 5.844437586738463
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.20966001131316692,
+        "peak_sigma": 14.169541106180871
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.2620558816060635,
+        "peak_sigma": 20.767923682471345
+      }
+    ],
+    "n_strong_FeII": 4
+  },
+  {
+    "object": "ye_694810504586905600",
+    "setup": "setup01_b2x1_C5_e0.073_x0.015",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_694810504586905600/setup01_b2x1_C5_e0.073_x0.015/processed",
+    "snr": {
+      "ccd3": null,
+      "ccd1": 43.628287294541785,
+      "ccd2": 65.03581541912752
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.21532179405329233,
+        "peak_sigma": 7.4247869040764485
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.08629941302945943,
+        "peak_sigma": 3.9305638257855713
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.1519898654871753,
+        "peak_sigma": 7.324473149360868
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.25738685669423833,
+        "peak_sigma": 15.295564892407809
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.3781256829959826,
+        "peak_sigma": 23.224477940762196
+      }
+    ],
+    "n_strong_FeII": 4
+  },
+  {
+    "object": "ye_4441490624997206400",
+    "setup": "setup01_b2x1_B2_e0.073_x0.014",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4441490624997206400/setup01_b2x1_B2_e0.073_x0.014/processed",
+    "snr": {
+      "ccd3": null,
+      "ccd1": 32.03623264193348,
+      "ccd2": 50.8855426421511
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.23895166204754337,
+        "peak_sigma": 6.071308458017576
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.11975759645238182,
+        "peak_sigma": 3.916958080290871
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.1614029219034746,
+        "peak_sigma": 6.068843792972678
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.2095521737158912,
+        "peak_sigma": 10.281538018423278
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.30209251711654794,
+        "peak_sigma": 17.315308437960407
+      }
+    ],
+    "n_strong_FeII": 4
+  },
+  {
+    "object": "ye_1388753524561982080",
+    "setup": "setup01_b2x2_C5_e0.073_x0.017",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1388753524561982080/setup01_b2x2_C5_e0.073_x0.017/processed",
+    "snr": {
+      "ccd2": 49.365268914554214,
+      "ccd3": null,
+      "ccd1": 32.554603746082684
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.22087513188814045,
+        "peak_sigma": 5.5248974945529
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.11222118639880707,
+        "peak_sigma": 4.07405719815416
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.14002954778871934,
+        "peak_sigma": 5.376869057947246
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.19548754208693164,
+        "peak_sigma": 8.974331874148339
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.3054541153902961,
+        "peak_sigma": 19.702114801091245
+      }
+    ],
+    "n_strong_FeII": 4
+  },
+  {
+    "object": "ye_4454087076881836672",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4454087076881836672/setup01_b2x2_C5_e0.073_x0.015/processed",
+    "snr": {
+      "ccd3": null,
+      "ccd2": 46.32956134733201,
+      "ccd1": 34.2674674536485
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.12860838426017696,
+        "peak_sigma": 4.194921108242124
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.21478514810854343,
+        "peak_sigma": 6.973622827346113
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.16455811831883527,
+        "peak_sigma": 5.312670189833179
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.19452736995522923,
+        "peak_sigma": 9.16289991053945
+      },
+      {
+        "wave": 5018.44,
+        "depth": 0.06950832257464856,
+        "peak_sigma": 2.845072920394614
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.10801103357513586,
+        "peak_sigma": 5.795266959115149
+      }
+    ],
+    "n_strong_FeII": 4
+  },
+  {
+    "object": "ye_4441490624997206400",
+    "setup": "setup02_b2x1_B2_e0.083_x1.058",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_4441490624997206400/setup02_b2x1_B2_e0.083_x1.058/processed",
+    "snr": {
+      "ccd2": 32.96567897381883,
+      "ccd3": 47.21168054045869,
+      "ccd1": null
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.1616119924756303,
+        "peak_sigma": 4.626400332138367
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.06621140337539577,
+        "peak_sigma": 1.938759002026821
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.1679220604845505,
+        "peak_sigma": 5.129843070509569
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.18532054310013923,
+        "peak_sigma": 8.267667282335172
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.3191109870386385,
+        "peak_sigma": 18.648135140043408
+      }
+    ],
+    "n_strong_FeII": 3
+  },
+  {
+    "object": "ye_1058762215022882816",
+    "setup": "setup02_b2x1_B2_e0.083_x1.058",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1058762215022882816/setup02_b2x1_B2_e0.083_x1.058/processed",
+    "snr": {
+      "ccd1": null,
+      "ccd3": 74.44024701060012,
+      "ccd2": 70.33366592248944
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.07544307736512323,
+        "peak_sigma": 4.962456316386781
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.022013471090639336,
+        "peak_sigma": 1.6354931209374755
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.05352178642846672,
+        "peak_sigma": 4.110840647819313
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.1264615709103155,
+        "peak_sigma": 10.843174240546553
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.18888908832794515,
+        "peak_sigma": 16.22458886321723
+      }
+    ],
+    "n_strong_FeII": 2
+  },
+  {
+    "object": "ye_1906988676548727296",
+    "setup": "setup01_b2x2_C5_e0.073_x0.013",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1906988676548727296/setup01_b2x2_C5_e0.073_x0.013/processed",
+    "snr": {
+      "ccd2": 151.06549855862843
+    },
+    "FeII_candidates": [
+      {
+        "wave": 5169.03,
+        "depth": 0.6426241814663933,
+        "peak_sigma": 144.75664979202173
+      }
+    ],
+    "n_strong_FeII": 1
+  },
+  {
+    "object": "ye_1262401668386861952",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_1262401668386861952/setup01_b2x2_C5_e0.073_x0.015/processed",
+    "snr": {
+      "ccd2": 137.17761901280682,
+      "ccd1": 13.639877151919704,
+      "ccd3": null
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.14884578940318904,
+        "peak_sigma": 1.4528672368632494
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.1474830846377837,
+        "peak_sigma": 1.8101501509410263
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.1492684033085271,
+        "peak_sigma": 2.3562374770951147
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.20335079568369907,
+        "peak_sigma": 4.010678480123304
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.3472515755001996,
+        "peak_sigma": 52.222937664943935
+      }
+    ],
+    "n_strong_FeII": 1
+  },
+  {
+    "object": "ye_6878939403622862720",
+    "setup": "setup01_b2x2_C5_e0.073_x0.013",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_6878939403622862720/setup01_b2x2_C5_e0.073_x0.013/processed",
+    "snr": {
+      "ccd2": 116.95165376924203
+    },
+    "FeII_candidates": [
+      {
+        "wave": 5169.03,
+        "depth": 0.47708608750198445,
+        "peak_sigma": 65.83490053108217
+      }
+    ],
+    "n_strong_FeII": 1
+  },
+  {
+    "object": "169389498",
+    "setup": "setup01_b2x2_C5_e0.073_x0.013",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/169389498/setup01_b2x2_C5_e0.073_x0.013/processed",
+    "snr": {
+      "ccd2": 107.5346698489247
+    },
+    "FeII_candidates": [
+      {
+        "wave": 5169.03,
+        "depth": 0.7210674538015514,
+        "peak_sigma": 106.22336705868804
+      }
+    ],
+    "n_strong_FeII": 1
+  },
+  {
+    "object": "ye_3879069845904157568",
+    "setup": "setup01_b2x1_C5_e0.073_x0.017",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_3879069845904157568/setup01_b2x1_C5_e0.073_x0.017/processed",
+    "snr": {
+      "ccd3": null,
+      "ccd1": 15.342142035651683,
+      "ccd2": 22.30706428461953
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.2667655441909975,
+        "peak_sigma": 3.2310846202353405
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.18595465723908755,
+        "peak_sigma": 2.845049384815699
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.26575796881501945,
+        "peak_sigma": 4.381717032115418
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.17255326130092308,
+        "peak_sigma": 3.4742667751403475
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.2863958532265255,
+        "peak_sigma": 5.599740097088162
+      }
+    ],
+    "n_strong_FeII": 1
+  },
+  {
+    "object": "ye_6876732649422636160",
+    "setup": "setup01_b2x2_C5_e0.073_x0.015",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_6876732649422636160/setup01_b2x2_C5_e0.073_x0.015/processed",
+    "snr": {
+      "ccd3": null,
+      "ccd2": 144.77538281940963,
+      "ccd1": 109.64864423888233
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.02076156791091932,
+        "peak_sigma": 1.6163767011595993
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.004517200501580554,
+        "peak_sigma": 0.5541640854185091
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.04094638297616937,
+        "peak_sigma": 4.687550217685844
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.021170568790167432,
+        "peak_sigma": 2.4408311056905236
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.011716115814006778,
+        "peak_sigma": 1.5710034503068873
+      }
+    ],
+    "n_strong_FeII": 0
+  },
+  {
+    "object": "ye_396335108052767",
+    "setup": "setup01_b2x2_C5_e0.073_x0.013",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_396335108052767/setup01_b2x2_C5_e0.073_x0.013/processed",
+    "snr": {
+      "ccd1": 48.30169973733418,
+      "ccd3": null,
+      "ccd2": 83.04645344271931
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.04902566549162346,
+        "peak_sigma": 1.2879429140254786
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.014998059991912394,
+        "peak_sigma": 0.788786839826288
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.02908740754749417,
+        "peak_sigma": 1.6003358816305344
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.04151878617398319,
+        "peak_sigma": 1.8515726052513346
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.04185732504910844,
+        "peak_sigma": 3.2713607199162187
+      }
+    ],
+    "n_strong_FeII": 0
+  },
+  {
+    "object": "ye_396334850941933",
+    "setup": "setup01_b2x2_C5_e0.073_x0.013",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_396334850941933/setup01_b2x2_C5_e0.073_x0.013/processed",
+    "snr": {
+      "ccd1": 37.57211897980106,
+      "ccd3": null,
+      "ccd2": 63.328857208398254
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.031755317464381205,
+        "peak_sigma": 1.1185573907815816
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.030267192365764695,
+        "peak_sigma": 1.2716321387597185
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.026332280447228573,
+        "peak_sigma": 1.091964972784002
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.058042847000956854,
+        "peak_sigma": 1.8062354358683925
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.03224743475787761,
+        "peak_sigma": 2.350020665096688
+      }
+    ],
+    "n_strong_FeII": 0
+  },
+  {
+    "object": "ye_6876732649422636160",
+    "setup": "setup02_b2x2_C5_e0.094_x0.244",
+    "path": "/home/aguado/Desktop/HIRES_definitivo/objects/Gaia_XP_real/ye_6876732649422636160/setup02_b2x2_C5_e0.094_x0.244/processed",
+    "snr": {
+      "ccd1": 20.864500287025614,
+      "ccd2": 28.93200372910089
+    },
+    "FeII_candidates": [
+      {
+        "wave": 4233.17,
+        "depth": 0.06391625566608594,
+        "peak_sigma": 1.0913874401092296
+      },
+      {
+        "wave": 4508.29,
+        "depth": 0.11632414732281027,
+        "peak_sigma": 2.5837227722079157
+      },
+      {
+        "wave": 4583.84,
+        "depth": 0.07125001799818043,
+        "peak_sigma": 1.231543673749754
+      },
+      {
+        "wave": 4923.93,
+        "depth": 0.04111497240314799,
+        "peak_sigma": 1.0626169913104153
+      },
+      {
+        "wave": 5018.44,
+        "depth": 0.048098031609361325,
+        "peak_sigma": 1.2355813226102468
+      },
+      {
+        "wave": 5169.03,
+        "depth": 0.09062907612170434,
+        "peak_sigma": 2.0835313361487926
+      }
+    ],
+    "n_strong_FeII": 0
+  }
+]

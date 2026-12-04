@@ -1,0 +1,154 @@
+{
+  "hires_diagnostic_plots.py": {
+    "time": "2026-05-20T00:28:08.048Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-05-20T002808_048Z/hires_diagnostic_plots.py"
+  },
+  "hires_postprocess.py": {
+    "time": "2026-10-14T20:00:00",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/disk_snapshots/hires_postprocess.py"
+  },
+  "prueba_masiva/run_all_objects_generic.py": {
+    "time": "2026-07-01T08:34:36.990Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-07-01T083436_990Z/prueba_masiva/run_all_objects_generic.py"
+  },
+  "hires_arm_qa.py": {
+    "time": "2026-05-29T22:36:11.861Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-05-29T223611_861Z/hires_arm_qa.py"
+  },
+  "hires_handle_ye_61952.py": {
+    "time": "2026-06-01T10:39:18.160Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-06-01T103918_160Z/hires_handle_ye_61952.py"
+  },
+  "hires_synple_compare.py": {
+    "time": "2026-06-01T22:46:29.470Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-06-01T224629_470Z/hires_synple_compare.py"
+  },
+  "plot_feh_histogram_augmented.py": {
+    "time": "2026-06-03T18:35:27.110Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-06-03T183527_110Z/plot_feh_histogram_augmented.py"
+  },
+  "hires_synple_catalog.py": {
+    "time": "2026-06-08T20:23:03.096Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-06-08T202303_096Z/hires_synple_catalog.py"
+  },
+  "hires_handle_10350_20260623_desirv_test.py": {
+    "time": "2026-06-25T14:38:52.397Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-06-25T143852_397Z/hires_handle_10350_20260623_desirv_test.py"
+  },
+  "run_all_nights_mass_test.py": {
+    "time": "2026-07-01T08:27:04.043Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-07-01T082704_043Z/run_all_nights_mass_test.py"
+  },
+  "prueba_masiva/run_10350_native_visits.py": {
+    "time": "2026-09-17T06:25:08.410Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/patch_242/prueba_masiva/run_10350_native_visits.py"
+  },
+  "hires_native_rv.py": {
+    "time": "2026-10-05T13:34:54.364Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-05T133454_364Z/hires_native_rv.py"
+  },
+  "tests/test_recovery.py": {
+    "time": "2026-10-05T13:37:30.617Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-05T133730_617Z/tests/test_recovery.py"
+  },
+  "hires_makee_recovery/arc_reidentify.py": {
+    "time": "2026-10-05T18:30:27.419Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-05T183027_419Z/hires_makee_recovery/arc_reidentify.py"
+  },
+  "hires_makee_recovery/build.py": {
+    "time": "2026-10-06T07:34:57.482Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-06T073457_482Z/hires_makee_recovery/build.py"
+  },
+  "hires_makee_recovery/trace_completion.py": {
+    "time": "2026-10-06T20:25:01.286Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-06T202501_286Z/hires_makee_recovery/trace_completion.py"
+  },
+  "hires_coadd_scaling.py": {
+    "time": "2026-10-07T09:29:43.816Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-07T092943_816Z/hires_coadd_scaling.py"
+  },
+  "hires_trace_plots.py": {
+    "time": "2026-10-08T11:49:36.481Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-08T114936_481Z/hires_trace_plots.py"
+  },
+  "hires_makee_recovery/trace_geometry.py": {
+    "time": "2026-10-09T10:57:32.271Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-09T105732_271Z/hires_makee_recovery/trace_geometry.py"
+  },
+  "tests/test_native_rv_reporting.py": {
+    "time": "2026-10-11T09:27:07.451Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-11T092707_451Z/tests/test_native_rv_reporting.py"
+  },
+  "tests/test_independent_ccf.py": {
+    "time": "2026-10-11T09:31:38.668Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-11T093138_668Z/tests/test_independent_ccf.py"
+  },
+  "hires_ccf_policy.py": {
+    "time": "2026-10-11T09:43:14.562Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-11T094314_562Z/hires_ccf_policy.py"
+  },
+  "tests/test_ccf_policy.py": {
+    "time": "2026-10-11T09:43:32.295Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-11T094332_295Z/tests/test_ccf_policy.py"
+  },
+  "hires_order_merge.py": {
+    "time": "2026-10-14T20:00:00",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/disk_snapshots/hires_order_merge.py"
+  },
+  "tests/test_order_merge.py": {
+    "time": "2026-10-11T19:12:54.489Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/patch_375/tests/test_order_merge.py"
+  },
+  "hires_frozen_merge.py": {
+    "time": "2026-10-14T22:28:23",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/documentation/overlap_rollout_20261014/source/hires_frozen_merge.py"
+  },
+  "tests/test_frozen_merge.py": {
+    "time": "2026-10-14T19:23:42.733Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-14T192342_733Z/tests/test_frozen_merge.py"
+  },
+  "tests/test_placeholder_orders.py": {
+    "time": "2026-10-15T19:00:14.864Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-15T190014_864Z/tests/test_placeholder_orders.py"
+  },
+  "hires_makee_recovery/test_red_orientation.py": {
+    "time": "2026-10-31T19:22:39.881Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-31T192239_881Z/hires_makee_recovery/test_red_orientation.py"
+  },
+  "hires_rv_overrides.py": {
+    "time": "2026-10-31T19:27:50.052Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-31T192750_052Z/hires_rv_overrides.py"
+  },
+  "tests/test_loa_override.py": {
+    "time": "2026-10-31T19:27:50.052Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-10-31T192750_052Z/tests/test_loa_override.py"
+  },
+  "tests/test_rv_order_selection.py": {
+    "time": "2026-11-01T01:10:49.802Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-11-01T011049_802Z/tests/test_rv_order_selection.py"
+  },
+  "tests/test_forced_blue_ccf.py": {
+    "time": "2026-11-01T02:49:00.938Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/history/2026-11-01T024900_938Z/tests/test_forced_blue_ccf.py"
+  },
+  "hires_handle_base.py": {
+    "time": "2026-10-31T19:27:49",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/disk_snapshots/hires_handle_base_before_loa_override.py"
+  },
+  "hires_synple_pipeline.py": {
+    "time": "2026-06-08T20:23:03.097Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/supplemental_baselines/hires_synple_pipeline.py"
+  },
+  "hires_exposure_coadd.py": {
+    "time": "2026-10-14T22:46:00",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/disk_snapshots/robust_coadd.py"
+  },
+  "hires_makee_recovery/edge_extract.py": {
+    "time": "2026-10-05T13:45:31.999Z",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/supplemental_baselines/edge_extract.py"
+  },
+  "hires_makee_recovery/staging.py": {
+    "time": "2026-10-08T23:59:59",
+    "source": "/home/aguado/Desktop/HIRES_definitivo/recovery_20261204/supplemental_baselines/staging.py"
+  }
+}

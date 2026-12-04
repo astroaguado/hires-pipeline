@@ -1,0 +1,17 @@
+{
+  "J0815+4729_setup03_b2x2_C5_e0.073_x0.015final_ccd1.fits": {
+    "max_flux_difference_in_sigma": 9.900427288463676e-07,
+    "flux_difference_p99": 1.0798908567366542e-08,
+    "max_relative_error_difference": 5.0819851250549775e-06
+  },
+  "J0815+4729_setup03_b2x2_C5_e0.073_x0.015final_ccd3.fits": {
+    "max_flux_difference_in_sigma": 3.7111168422795786e-07,
+    "flux_difference_p99": 4.158955064781365e-09,
+    "max_relative_error_difference": 4.833189848341135e-09
+  },
+  "J0815+4729_setup03_b2x2_C5_e0.073_x0.015final_ccd2.fits": {
+    "max_flux_difference_in_sigma": 4.4776245332118964e-07,
+    "flux_difference_p99": 5.789115311571892e-09,
+    "max_relative_error_difference": 7.492937714737025e-09
+  }
+}

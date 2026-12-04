@@ -1,0 +1,36 @@
+GAIA XP — EXPERIMENTAL LTE BATCH
+
+Inventory: 26 objects, 31 separate setups.
+30 setups prepared (C5 and B2); 1 completed pilot preserved.
+Each setup writes only to its own processed/analysis directory.
+queue.csv is the readable inventory; queue.json also records input SHA256 hashes.
+
+Inspect queue (no processing):
+/home/aguado/miniconda3/bin/python /home/aguado/Desktop/HIRES_definitivo/scripts/base/run_xp_lte_batch.py
+
+Measure candidate Fe lines and input quality for all prepared setups:
+/home/aguado/miniconda3/bin/python /home/aguado/Desktop/HIRES_definitivo/scripts/base/run_xp_lte_batch.py --execute --stage screening
+
+Run the full experimental sequence for prepared setups:
+/home/aguado/miniconda3/bin/python /home/aguado/Desktop/HIRES_definitivo/scripts/base/run_xp_lte_batch.py --execute --stage all
+
+Optional: --limit 1 or --object <directory_name>.
+Sequential objects; synthesis modules use internal parallelism. One batch process at a time.
+Each analysis/batch_status.json records progress or failure; logs are in analysis/logs/.
+Input changes stop that case. Existing completed analyses are preserved.
+
+Method: LTE Fe excitation/ionization equilibrium, semiempirical microturbulence,
+second-pass blend validation and elemental synthesis. No DESI83069 fixed parameters.
+Seed 5250/2.5/-2.0 is a numerical starting point, not an adopted result.
+Pilot search domain: Teff 4200–6500 K, logg 0.3–4.7, [Fe/H] -3.5 to -0.5.
+Insufficient Fe lines, non-convergence or failed validation leave a pending case;
+this pilot is not guaranteed to solve stars outside that domain.
+C5 and B2 use nominal R=37500; B2 resolution explicitly confirmed by user.
+Outputs: parameters, line profiles, abundance tables, results.txt, and LTE
+chemical_fingerprint_LTE.pdf ([X/Fe] above [X/H], target versus HE1327).
+Li is reported in tables, excluded from fingerprints.
+
+Preparation validation: Python syntax, queue dry run, input hashes, and a real
+screening run on ye_1077710515516587264: 146 Fe I and 29 Fe II candidates.
+These are pre-synthesis candidates, not validated atmospheric parameters.
+Full-lot scientific validation remains to be performed during execution.
