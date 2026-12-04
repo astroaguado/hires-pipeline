@@ -1,0 +1,12 @@
+{
+  "analysis": {
+    "primary": "hires_iron_equilibrium_pipeline.py",
+    "method": "Fe I/Fe II excitation and ionization equilibrium; LTE first; semiempirical microturbulence; MKK/SYNPLE synthesis",
+    "secondary": "hires_synple_pipeline.py",
+    "secondary_method": "Adopted DESI/OSIRIS or other external catalog parameters",
+    "automatic_fallback": false,
+    "output_location": "<object>/<setup>/processed/analysis",
+    "requires_prepared_analysis_config": true,
+    "preserve_quality_gates": true
+  }
+}

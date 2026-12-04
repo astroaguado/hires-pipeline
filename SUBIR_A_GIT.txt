@@ -1,0 +1,124 @@
+HIRES — publicar el repositorio y guardar siguientes cambios
+==========================================================
+
+Estado comprobado el 2026-12-04
+Repositorio local: /home/aguado/Desktop/HIRES_keck_shared
+Rama: recovery/2026-12-04
+El código ya tiene commits locales. Todavía no hay remoto configurado:
+no existe aún una copia subida a GitHub/GitLab desde este repositorio.
+El tercer paso principal es hires_iron_equilibrium_pipeline.py (Fe LTE).
+hires_synple_pipeline.py es la alternativa secundaria de catálogo.
+
+1. Crear el destino remoto
+En GitHub o GitLab, crea un repositorio PRIVADO vacío, por ejemplo hires-pipeline.
+No añadas README, licencia ni .gitignore al crearlo: ya tenemos un historial.
+Copia su URL SSH o HTTPS. No pongas contraseñas/tokens dentro de la URL.
+Con SSH necesitas una clave autorizada; con HTTPS utiliza el mecanismo de
+credenciales del proveedor (en GitHub, token/gestor, no contraseña de la cuenta).
+
+2. Conectar y subir (ejecutar en una terminal)
+
+cd /home/aguado/Desktop/HIRES_keck_shared
+git status
+git remote add origin URL_DEL_REPOSITORIO
+git push -u origin HEAD
+
+Sustituye URL_DEL_REPOSITORIO por la URL real, sin los corchetes de ejemplos.
+HEAD sube la rama actual recovery/2026-12-04 y sus commits. No renombra nada.
+Si origin ya existe, comprueba primero git remote -v. Solo si apunta al destino
+incorrecto, corrígelo con git remote set-url origin URL_DEL_REPOSITORIO.
+No uses --force para resolver errores de subida.
+
+3. Verificar que se ha subido
+
+git remote -v
+git fetch origin
+git rev-parse HEAD
+git rev-parse '@{upstream}'
+git status -sb
+
+Los dos hashes deben coincidir. Comprueba también en la web que aparecen
+hires_makee_recovery/, hires_handle_base.py, hires_postprocess.py,
+hires_iron_equilibrium_pipeline.py, iron_lte_modules/ y RECOVERY_STATUS.txt.
+Un push rechazado o una petición de autenticación sin completar NO es una copia.
+
+4. Guardar siguientes mejoras
+Configura tu identidad real una vez, solo para este repositorio:
+
+git config user.name 'TU NOMBRE'
+git config user.email 'TU EMAIL DE GIT'
+
+Después de cada cambio probado:
+
+git status --short
+git diff
+git add -A
+git diff --cached --stat
+git commit -m 'Describe la mejora y su validación'
+git push
+
+Revisa lo que vas a añadir: no subas credenciales ni datos de ciencia por error.
+Los primeros commits de rescate usan la identidad técnica HIRES recovery.
+No es necesario reescribirlos para configurar tu identidad a partir de ahora.
+
+IMPORTANTE: alcance real de esta copia
+Git guarda solo archivos dentro de este repositorio. MAKEE, handle,
+postprocessing y la copia del análisis están aquí. Sin embargo, algunos scripts
+activos sobreviven fuera, en HIRES_definitivo/scripts; preserved_scripts/ y
+preserved_recipes/ son instantáneas de esos originales, no sincronización
+automática. Antes de guardar una modificación hecha fuera del repositorio,
+actualiza su copia correspondiente y revisa el diff. El mapa de procedencia está
+en recovery/preserved_sources.json. El análisis activo está en
+HIRES_definitivo/scripts/base/hires_iron_equilibrium_pipeline.py y
+HIRES_definitivo/scripts/base/iron_lte_modules/: sus cambios también deben quedar
+reflejados en las copias del repositorio. No basta con git push si se editó fuera.
+
+Este repositorio NO contiene todos los FITS, masters, modelos atmosféricos,
+instalaciones externas ni cachés. Sí contiene código, pruebas, recetas,
+catálogos pequeños y documentación de recuperación. Consulta RECOVERY_STATUS.txt
+para las validaciones realizadas y las limitaciones todavía pendientes.
+
+5. Recuperar en otra máquina o tras perder la carpeta
+
+git clone URL_DEL_REPOSITORIO HIRES_keck_shared
+
+Comprueba la rama recovery/2026-12-04 y sigue README.txt para las dependencias.
+Clonar recupera el código; las rutas externas y datos necesitan restaurarse aparte.
+
+Respaldo local adicional
+/home/aguado/Desktop/HIRES_pipeline_backups/ contiene un Git bundle, un tar de
+código/evidencias y SHA256SUMS. Son instantáneas fechadas, no se actualizan solas.
+Para clonar el bundle sin red:
+
+git clone /home/aguado/Desktop/HIRES_pipeline_backups/HIRES_pipeline_20261204.bundle HIRES_recuperado
+
+Una copia remota o en otro disco protege además frente a perder este ordenador.
+
+Error 403: Permission denied to astroaguado
+El remoto local apunta a https://github.com/astroaguado/hires-pipeline.git.
+GitHub reconoce la identidad pero rechaza la escritura. Revisar el token en
+https://github.com/settings/personal-access-tokens :
+- Resource owner: astroaguado.
+- Repository access: Only select repositories -> hires-pipeline.
+- Repository permissions: Contents -> Read and write (no solo Read).
+Guardar los cambios y reintentar git push -u origin HEAD usando ese token.
+Si se genera un token nuevo, pegar el nuevo; nunca compartirlo en el chat.
+No se ha detectado credential.helper configurado en esta comprobación.
+La subida sigue pendiente hasta que GitHub confirme el push.
+Referencia: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens
+
+ALTERNATIVA: subir desde la página de GitHub, sin token en la terminal
+En Desktop/HIRES_subida_web hay tres lotes con los archivos versionados.
+En el repositorio, usa Add file > Upload files (o uploading an existing file
+si está vacío). Arrastra EL CONTENIDO de lote_01, no la carpeta lote_01.
+Confirma con Commit changes. Repite con lote_02 y lote_03, siempre en la raíz
+del mismo repositorio y en la misma rama. Conserva las subcarpetas interiores.
+Activa mostrar archivos ocultos (Ctrl+H) para incluir .gitignore.
+GitHub permite hasta 100 archivos por subida y 25 MiB por archivo; los lotes
+preparados cumplen ambos límites. No subas nunca la carpeta interna .git.
+El último lote contiene historial_local.bundle: preserva el historial previo
+como copia recuperable, pero la web no lo importa como commits del repositorio.
+La subida web crea un historial nuevo. No intentes unirlo después al local
+con un push forzado; primero hay que reconciliar las dos historias o clonar
+el repositorio web como nueva copia de trabajo.
+Referencia: https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository

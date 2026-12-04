@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "object": "83069",
+      "adopted": -152.96908992147053,
+      "temporary_export": true,
+      "max_line_area_bias": 0.004529230212842794,
+      "flagged_continua": [
+        {
+          "order": 2,
+          "error": "Non-positive continuum"
+        }
+      ]
+    },
+    {
+      "object": "9103",
+      "adopted": -289.359814281778,
+      "temporary_export": true,
+      "max_line_area_bias": 0.0018187011436285871,
+      "flagged_continua": []
+    }
+  ],
+  "note": "Temporary sessions/exports only; review flags are not scientific approval."
+}

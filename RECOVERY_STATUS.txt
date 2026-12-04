@@ -1,0 +1,45 @@
+HIRES recovery status — 2026-12-04
+
+Operational source restored to /home/aguado/Desktop/HIRES_keck_shared.
+The original scripts/base links resolve again; no science product was overwritten.
+
+RECOVERED AND CHECKED
+- MAKEE extraction/recovery helpers, measured traces, forced edges, wavelength
+  calibration helpers, red CCD orientation, Fortran modifications and binaries.
+- Handle: three RV modes, two templates, per-CCD correction, explicit RV donors,
+  placeholder-order masks, coverage preservation, coaddition and trace plots.
+- Postprocessing: continuum, covariance-aware overlap merge, QA gates and plots.
+- Legacy MKK/SYNPLE third stage, coordinate matching and fallback catalogs.
+- Surviving independent LTE analysis, element synthesis, chemical fingerprints,
+  interactive experiments and campaign launch recipes preserved in Git.
+
+VALIDATION
+- 41 core tests passed from the restored canonical path.
+- Red orientation regression passed: active columns only, raw preserved,
+  FITS checksums and prevention of accidental repeated inversion.
+- J0815: all three final FITS and plots regenerated in a separate test directory.
+  Maximum flux difference below 1e-6 times the archived pixel error in every CCD.
+  The largest absolute discrepancy is at 3563.44 A, flux~183, error~1178;
+  tiny continuum rounding differences are amplified in this noisy blue edge.
+  99% of blue pixels differ by less than 1.1e-8 normalized flux.
+- Frozen merge source SHA256 exactly matches archived J0815 provenance.
+- XP control: CCD2/CCD3 flux exactly reproduced; historical CCD1 QA rejection
+  reproduced. The rejection gate was retained.
+- Legacy synthesis dry run for 10350 resolves its catalog and parameters.
+  This is a configuration check, not a fresh atmosphere/synthesis calculation.
+- 2MASS handle completed; CCD2 RV=-7.76 km/s accepted. Blue template disagreement
+  persists with G band and CaHK; CCD3 lacks Halpha. No RV was forced.
+
+LIMITS / STILL PENDING
+This recovers the pipeline code, not proof that every historical file or science
+product from the vanished shared folder has been recovered. Old caches and some
+historical outputs may remain absent. No full MAKEE re-reduction was performed
+in this validation; recovered executables match existing reference hashes.
+2MASS three-arm processing/analysis and unsuccessful Gaia XP analyses remain
+scientific follow-up tasks. No pending result is silently marked as valid.
+The existing LTE modules and workflows remain active at their original paths;
+Git copies in preserved_scripts are recovery snapshots, not replacement launchers.
+Catalog inventory and seed restored from surviving 2025A copies: use an explicit
+campaign inventory/catalog for newer targets, not an assumed complete default.
+External MAKEE/MKK/SYNPLE installations, templates, atmosphere grids and science
+inputs are not made self-contained by the code repository.
